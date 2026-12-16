@@ -138,7 +138,7 @@ namespace Gematria
                 AutomationProperties.SetName(button, $"Hebrew letter {letter}");
                 button.Click += (_, _) => InsertAtSelection(letter.ToString());
                 Grid.SetRow(button, index / 7);
-                Grid.SetColumn(button, index % 7);
+                Grid.SetColumn(button, 6 - index % 7);
                 LetterKeypadGrid.Children.Add(button);
             }
         }

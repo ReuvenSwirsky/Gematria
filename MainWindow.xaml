@@ -86,7 +86,7 @@
                                 <Button x:Name="SpaceButton" Grid.Column="2" Content="Space" Style="{StaticResource ActionKeyStyle}" Click="SpaceButton_Click" />
                             </Grid>
 
-                            <Grid x:Name="LetterKeypadGrid" ColumnSpacing="0" RowSpacing="0">
+                            <Grid x:Name="LetterKeypadGrid" ColumnSpacing="0" RowSpacing="0" FlowDirection="LeftToRight">
                                 <Grid.ColumnDefinitions>
                                     <ColumnDefinition Width="*" />
                                     <ColumnDefinition Width="*" />

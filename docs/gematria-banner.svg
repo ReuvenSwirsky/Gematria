@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
   <title id="title">Gematria calculator illustration</title>
-  <desc id="desc">A warm, parchment-colored illustration of a Hebrew letter calculator with a total of 376.</desc>
+  <desc id="desc">The complete Hebrew letter calculator, including its method selector, total of 376, text entry, action buttons, and full keypad.</desc>
   <defs>
 	<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
 	  <stop stop-color="#f5ebd8"/>
@@ -11,34 +11,52 @@
 	  <stop offset="1" stop-color="#1c2d23"/>
 	</linearGradient>
   </defs>
-  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
-  <circle cx="109" cy="335" r="190" fill="#fff8e9" opacity=".22"/>
+  <rect width="1200" height="800" rx="24" fill="url(#bg)"/>
+  <circle cx="109" cy="655" r="220" fill="#fff8e9" opacity=".22"/>
   <circle cx="1110" cy="20" r="220" fill="#ae8c5c" opacity=".12"/>
   <g font-family="Segoe UI, Arial, sans-serif">
-	<text x="75" y="137" fill="#795b3b" font-size="17" font-weight="700" letter-spacing="5">HEBREW LETTER CALCULATOR</text>
-	<text x="70" y="210" fill="#35271a" font-size="68" font-weight="700">Gematria</text>
-	<text x="75" y="255" fill="#68513a" font-size="24">Discover the value in every letter.</text>
-	<rect x="75" y="294" width="211" height="42" rx="21" fill="#755437"/>
-	<text x="180" y="321" fill="#fff8e8" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="1">EXPLORE THE NUMBERS</text>
+	<text x="75" y="297" fill="#795b3b" font-size="17" font-weight="700" letter-spacing="4">HEBREW LETTER CALCULATOR</text>
+	<text x="70" y="370" fill="#35271a" font-size="68" font-weight="700">Gematria</text>
+	<text x="75" y="415" fill="#68513a" font-size="24">Discover the value in every letter.</text>
+	<rect x="75" y="454" width="224" height="42" rx="21" fill="#755437"/>
+	<text x="187" y="481" fill="#fff8e8" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="1">EXPLORE THE NUMBERS</text>
   </g>
-  <g transform="translate(744 39)">
-	<rect x="9" y="12" width="345" height="344" rx="26" fill="#4c3523" opacity=".16"/>
-	<rect width="345" height="344" rx="26" fill="#cbb58f" stroke="#96764c" stroke-width="3"/>
-	<rect x="15" y="15" width="315" height="314" rx="18" fill="#e2d2b4" stroke="#f1e4c9" stroke-width="3"/>
-	<text x="34" y="48" fill="#59432c" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2">GEMATRIA</text>
-	<rect x="33" y="65" width="279" height="104" rx="12" fill="url(#screen)" stroke="#18251e" stroke-width="3"/>
-	<text x="52" y="91" fill="#b2c7a7" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="2">TOTAL VALUE</text>
-	<text x="291" y="148" text-anchor="end" fill="#e5e9c9" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="600">376</text>
-	<rect x="33" y="184" width="279" height="45" rx="8" fill="#faf3e6" stroke="#c2ab86"/>
-	<text x="291" y="216" text-anchor="end" fill="#35271a" font-family="Segoe UI, Arial, sans-serif" font-size="26">שלום</text>
+  <g transform="translate(665 25)" font-family="Segoe UI, Arial, sans-serif">
+	<rect x="9" y="12" width="480" height="750" rx="26" fill="#4c3523" opacity=".16"/>
+	<rect width="480" height="750" rx="26" fill="#cbb58f" stroke="#96764c" stroke-width="3"/>
+	<rect x="15" y="15" width="450" height="720" rx="18" fill="#d8c6a5" stroke="#f0e2c4" stroke-width="3"/>
+	<text x="37" y="46" fill="#59432c" font-size="12" font-weight="700" letter-spacing="2">GEMATRIA</text>
+	<text x="37" y="75" fill="#35271a" font-size="23" font-weight="600">Hebrew letter calculator</text>
+	<text x="37" y="104" fill="#59432c" font-size="11" font-weight="700" letter-spacing="1">CALCULATION METHOD</text>
+	<rect x="37" y="116" width="404" height="42" rx="7" fill="#faf3e6" stroke="#c2ab86"/>
+	<text x="51" y="143" fill="#35271a" font-size="16">Standard · Mispar Hechrechi</text>
+	<path d="M411 133l7 7 7-7" fill="none" stroke="#59432c" stroke-width="2"/>
+	<text x="37" y="179" fill="#59432c" font-size="12">Letters use values 1–400; final forms keep their base-letter values.</text>
+	<rect x="37" y="194" width="404" height="104" rx="12" fill="url(#screen)" stroke="#18251e" stroke-width="3"/>
+	<text x="55" y="218" fill="#b2c7a7" font-size="10" font-weight="700" letter-spacing="2">TOTAL VALUE</text>
+	<text x="421" y="279" text-anchor="end" fill="#e5e9c9" font-size="58" font-weight="600">376</text>
+	<text x="37" y="323" fill="#59432c" font-size="11" font-weight="700" letter-spacing="1">ENTER HEBREW TEXT</text>
+	<rect x="37" y="333" width="404" height="49" rx="7" fill="#faf3e6" stroke="#c2ab86"/>
+	<text x="422" y="366" text-anchor="end" fill="#35271a" font-size="26">שלום</text>
+	<rect x="37" y="397" width="128" height="39" rx="8" fill="#a64f3d" stroke="#78372b" stroke-width="2"/>
+	<rect x="175" y="397" width="128" height="39" rx="8" fill="#755437" stroke="#4c3523" stroke-width="2"/>
+	<rect x="313" y="397" width="128" height="39" rx="8" fill="#755437" stroke="#4c3523" stroke-width="2"/>
+	<g fill="#f9f1df" font-size="15" font-weight="600" text-anchor="middle">
+	  <text x="101" y="422">Clear</text><text x="239" y="422">⌫  Delete</text><text x="377" y="422">Space</text>
+	</g>
 	<g fill="#f2e6cf" stroke="#b99d70" stroke-width="2">
-	  <rect x="33" y="246" width="56" height="54" rx="8"/>
-	  <rect x="108" y="246" width="56" height="54" rx="8"/>
-	  <rect x="183" y="246" width="56" height="54" rx="8"/>
-	  <rect x="256" y="246" width="56" height="54" rx="8"/>
+	  <rect x="37" y="450" width="50" height="50" rx="8"/><rect x="96" y="450" width="50" height="50" rx="8"/><rect x="155" y="450" width="50" height="50" rx="8"/><rect x="214" y="450" width="50" height="50" rx="8"/><rect x="273" y="450" width="50" height="50" rx="8"/><rect x="332" y="450" width="50" height="50" rx="8"/><rect x="391" y="450" width="50" height="50" rx="8"/>
+	  <rect x="37" y="508" width="50" height="50" rx="8"/><rect x="96" y="508" width="50" height="50" rx="8"/><rect x="155" y="508" width="50" height="50" rx="8"/><rect x="214" y="508" width="50" height="50" rx="8"/><rect x="273" y="508" width="50" height="50" rx="8"/><rect x="332" y="508" width="50" height="50" rx="8"/><rect x="391" y="508" width="50" height="50" rx="8"/>
+	  <rect x="37" y="566" width="50" height="50" rx="8"/><rect x="96" y="566" width="50" height="50" rx="8"/><rect x="155" y="566" width="50" height="50" rx="8"/><rect x="214" y="566" width="50" height="50" rx="8"/><rect x="273" y="566" width="50" height="50" rx="8"/><rect x="332" y="566" width="50" height="50" rx="8"/><rect x="391" y="566" width="50" height="50" rx="8"/>
+	  <rect x="96" y="624" width="50" height="50" rx="8"/><rect x="155" y="624" width="50" height="50" rx="8"/><rect x="214" y="624" width="50" height="50" rx="8"/><rect x="273" y="624" width="50" height="50" rx="8"/><rect x="332" y="624" width="50" height="50" rx="8"/><rect x="391" y="624" width="50" height="50" rx="8"/>
 	</g>
-	<g fill="#35271a" font-family="Segoe UI, Arial, sans-serif" font-size="26" text-anchor="middle">
-	  <text x="61" y="282">א</text><text x="136" y="282">ב</text><text x="211" y="282">ג</text><text x="284" y="282">ד</text>
+	<g fill="#35271a" font-size="25" text-anchor="middle">
+	  <text x="416" y="484">א</text><text x="357" y="484">ב</text><text x="298" y="484">ג</text><text x="239" y="484">ד</text><text x="180" y="484">ה</text><text x="121" y="484">ו</text><text x="62" y="484">ז</text>
+	  <text x="416" y="542">ח</text><text x="357" y="542">ט</text><text x="298" y="542">י</text><text x="239" y="542">כ</text><text x="180" y="542">ך</text><text x="121" y="542">ל</text><text x="62" y="542">מ</text>
+	  <text x="416" y="600">ם</text><text x="357" y="600">נ</text><text x="298" y="600">ן</text><text x="239" y="600">ס</text><text x="180" y="600">ע</text><text x="121" y="600">פ</text><text x="62" y="600">ף</text>
+	  <text x="416" y="658">צ</text><text x="357" y="658">ץ</text><text x="298" y="658">ק</text><text x="239" y="658">ר</text><text x="180" y="658">ש</text><text x="121" y="658">ת</text>
 	</g>
+	<rect x="37" y="687" width="404" height="32" rx="8" fill="#ede0c6"/>
+	<text x="239" y="707" fill="#59432c" font-size="11" text-anchor="middle">Only Hebrew letters are scored; other characters count as zero.</text>
   </g>
 </svg>
