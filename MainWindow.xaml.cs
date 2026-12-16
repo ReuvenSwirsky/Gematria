@@ -1,6 +1,7 @@
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Automation;
 using Microsoft.UI.Xaml.Controls;
+using Microsoft.UI.Composition.SystemBackdrops;
 using Microsoft.UI.Xaml.Media;
 using System.Collections.Generic;
 using Windows.UI;
@@ -99,9 +100,18 @@ namespace Gematria
         public MainWindow()
         {
             InitializeComponent();
+            Title = "Gematria";
+
+            if (MicaController.IsSupported())
+            {
+                SystemBackdrop = new MicaBackdrop
+                {
+                    Kind = MicaKind.Base
+                };
+            }
+
             CreateLetterKeypad();
-            UpdateMethodDescription();
-            UpdateValue();
+            MethodComboBox.SelectedIndex = 0;
         }
 
         private void CreateLetterKeypad()

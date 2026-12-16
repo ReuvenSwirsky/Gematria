@@ -5,12 +5,7 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-    mc:Ignorable="d"
-    Title="Gematria">
-
-    <Window.SystemBackdrop>
-        <MicaBackdrop />
-    </Window.SystemBackdrop>
+    mc:Ignorable="d">
 
     <Grid Background="#E9DFC9">
         <Grid.Resources>
@@ -55,7 +50,7 @@
                                     <TextBlock Text="Hebrew letter calculator" FontSize="26" FontWeight="SemiBold" Foreground="#35271A" />
                                 </StackPanel>
                                 <TextBlock Text="CALCULATION METHOD" FontSize="12" FontWeight="Bold" CharacterSpacing="120" Foreground="#59432C" />
-                                <ComboBox x:Name="MethodComboBox" MinHeight="56" HorizontalAlignment="Stretch" SelectedIndex="0" SelectionChanged="MethodComboBox_SelectionChanged">
+                                <ComboBox x:Name="MethodComboBox" MinHeight="56" HorizontalAlignment="Stretch" SelectionChanged="MethodComboBox_SelectionChanged">
                                     <ComboBoxItem Content="Standard · Mispar Hechrechi" />
                                     <ComboBoxItem Content="Elevated finals · Mispar Gadol" />
                                     <ComboBoxItem Content="Ordinal · Mispar Siduri" />
