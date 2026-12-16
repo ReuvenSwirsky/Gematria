@@ -2,7 +2,7 @@
 
 A Windows desktop calculator for exploring the numerical value of Hebrew text.
 
-![Illustrated Gematria calculator showing the value 376](docs/gematria-banner.svg)
+![Gematria app showing the full calculator and a total of 376](docs/gematria-app.png)
 
 ## Features
 
