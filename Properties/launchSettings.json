@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Gematria (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Gematria (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
