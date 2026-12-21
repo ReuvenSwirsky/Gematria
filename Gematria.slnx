@@ -10,4 +10,7 @@
     <Platform Solution="*|x86" Project="x86" />
     <Deploy />
   </Project>
+  <Project Path="Gematria.Core/Gematria.Core.csproj" />
+  <Project Path="Gematria.Linux/Gematria.Linux.csproj" />
+  <Project Path="Gematria.Tests/Gematria.Tests.csproj" />
 </Solution>

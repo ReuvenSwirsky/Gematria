@@ -1,0 +1,207 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Gematria.Linux.MainWindow"
+        Title="Gematria"
+        Width="920"
+        Height="1040"
+        MinWidth="720"
+        MinHeight="780"
+        Background="#E9DFC9"
+        FontFamily="Noto Sans Hebrew, Noto Sans, DejaVu Sans, Liberation Sans, Inter, sans-serif">
+
+  <Window.Styles>
+    <Style Selector="Button.letterKey">
+      <Setter Property="MinWidth" Value="56" />
+      <Setter Property="MinHeight" Value="60" />
+      <Setter Property="Margin" Value="4" />
+      <Setter Property="Padding" Value="4" />
+      <Setter Property="FontFamily" Value="Noto Sans Hebrew, Noto Serif Hebrew, DejaVu Sans, FreeSans, sans-serif" />
+      <Setter Property="FontSize" Value="28" />
+      <Setter Property="Foreground" Value="#35271A" />
+      <Setter Property="Background" Value="#F2E6CF" />
+      <Setter Property="BorderBrush" Value="#B99D70" />
+      <Setter Property="BorderThickness" Value="0,0,0,4" />
+      <Setter Property="CornerRadius" Value="10" />
+      <Setter Property="HorizontalAlignment" Value="Stretch" />
+      <Setter Property="HorizontalContentAlignment" Value="Center" />
+      <Setter Property="VerticalContentAlignment" Value="Center" />
+    </Style>
+    <Style Selector="Button.actionKey">
+      <Setter Property="MinHeight" Value="56" />
+      <Setter Property="Margin" Value="4" />
+      <Setter Property="Padding" Value="14,8" />
+      <Setter Property="FontSize" Value="18" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+      <Setter Property="Foreground" Value="#F9F1DF" />
+      <Setter Property="Background" Value="#755437" />
+      <Setter Property="BorderBrush" Value="#4C3523" />
+      <Setter Property="BorderThickness" Value="0,0,0,4" />
+      <Setter Property="CornerRadius" Value="10" />
+      <Setter Property="HorizontalAlignment" Value="Stretch" />
+      <Setter Property="HorizontalContentAlignment" Value="Center" />
+    </Style>
+    <Style Selector="Button.clearKey">
+      <Setter Property="MinHeight" Value="56" />
+      <Setter Property="Margin" Value="4" />
+      <Setter Property="Padding" Value="14,8" />
+      <Setter Property="FontSize" Value="18" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+      <Setter Property="Foreground" Value="#F9F1DF" />
+      <Setter Property="Background" Value="#A64F3D" />
+      <Setter Property="BorderBrush" Value="#78372B" />
+      <Setter Property="BorderThickness" Value="0,0,0,4" />
+      <Setter Property="CornerRadius" Value="10" />
+      <Setter Property="HorizontalAlignment" Value="Stretch" />
+      <Setter Property="HorizontalContentAlignment" Value="Center" />
+    </Style>
+    <Style Selector="TextBox.hebrewInput">
+      <Setter Property="MinHeight" Value="76" />
+      <Setter Property="Padding" Value="16,10" />
+      <Setter Property="FontFamily" Value="Noto Sans Hebrew, Noto Serif Hebrew, DejaVu Sans, FreeSans, sans-serif" />
+      <Setter Property="FontSize" Value="30" />
+      <Setter Property="TextAlignment" Value="Right" />
+      <Setter Property="FlowDirection" Value="RightToLeft" />
+      <Setter Property="Background" Value="#F7F1E4" />
+      <Setter Property="Foreground" Value="#35271A" />
+      <Setter Property="BorderBrush" Value="#B99D70" />
+      <Setter Property="CornerRadius" Value="10" />
+    </Style>
+    <Style Selector="ComboBox.methodSelector">
+      <Setter Property="MinHeight" Value="56" />
+      <Setter Property="HorizontalAlignment" Value="Stretch" />
+      <Setter Property="FontSize" Value="16" />
+      <Setter Property="Background" Value="#F7F1E4" />
+      <Setter Property="Foreground" Value="#35271A" />
+    </Style>
+  </Window.Styles>
+
+  <ScrollViewer HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
+    <Grid Margin="16,24,16,32">
+      <Border MaxWidth="820"
+              Padding="24"
+              HorizontalAlignment="Center"
+              Background="#CBB58F"
+              BorderBrush="#96764C"
+              BorderThickness="2"
+              CornerRadius="26">
+        <Border Background="#D8C6A5"
+                BorderBrush="#F0E2C4"
+                BorderThickness="3"
+                CornerRadius="20"
+                Padding="20">
+          <StackPanel Spacing="16">
+            <StackPanel Spacing="8">
+              <StackPanel Spacing="2">
+                <TextBlock Text="GEMATRIA"
+                           FontSize="14"
+                           FontWeight="Bold"
+                           LetterSpacing="2.4"
+                           Foreground="#59432C" />
+                <TextBlock Text="Hebrew letter calculator"
+                           FontSize="26"
+                           FontWeight="SemiBold"
+                           Foreground="#35271A" />
+              </StackPanel>
+              <TextBlock Text="CALCULATION METHOD"
+                         FontSize="12"
+                         FontWeight="Bold"
+                         LetterSpacing="1.6"
+                         Foreground="#59432C" />
+              <ComboBox x:Name="MethodComboBox"
+                        Classes="methodSelector"
+                        SelectedIndex="0"
+                        SelectionChanged="MethodComboBox_SelectionChanged">
+                <ComboBoxItem Content="Standard · Mispar Hechrechi" />
+                <ComboBoxItem Content="Elevated finals · Mispar Gadol" />
+                <ComboBoxItem Content="Ordinal · Mispar Siduri" />
+                <ComboBoxItem Content="Reduced · Mispar Katan" />
+              </ComboBox>
+              <TextBlock x:Name="MethodDescriptionText"
+                         Text="Letters use values 1–400; final forms keep their base-letter values."
+                         TextWrapping="Wrap"
+                         FontSize="14"
+                         Foreground="#59432C"
+                         FlowDirection="LeftToRight" />
+            </StackPanel>
+
+            <Border Background="#24372C"
+                    BorderBrush="#18251E"
+                    BorderThickness="4"
+                    CornerRadius="14"
+                    Padding="20,14">
+              <Grid RowDefinitions="Auto,Auto,Auto">
+                <TextBlock Text="TOTAL VALUE"
+                           FontSize="12"
+                           FontWeight="Bold"
+                           LetterSpacing="2.4"
+                           Foreground="#B2C7A7" />
+                <TextBlock x:Name="ValueText"
+                           Grid.Row="1"
+                           Text="0"
+                           FontSize="64"
+                           FontWeight="SemiBold"
+                           Foreground="#E5E9C9"
+                           HorizontalAlignment="Right"
+                           TextAlignment="Right" />
+                <TextBlock x:Name="BreakdownText"
+                           Grid.Row="2"
+                           Text=""
+                           FontFamily="Noto Sans Hebrew, Noto Serif Hebrew, DejaVu Sans, FreeSans, sans-serif"
+                           FontSize="16"
+                           Foreground="#C5D4B8"
+                           TextWrapping="Wrap"
+                           FlowDirection="RightToLeft"
+                           TextAlignment="Right"
+                           Margin="0,8,0,0" />
+              </Grid>
+            </Border>
+
+            <StackPanel Spacing="8">
+              <TextBlock Text="ENTER HEBREW TEXT"
+                         FontSize="12"
+                         FontWeight="Bold"
+                         LetterSpacing="1.6"
+                         Foreground="#59432C" />
+              <TextBox x:Name="InputTextBox"
+                       Classes="hebrewInput"
+                       Watermark="הקלד או בחר אותיות"
+                       TextChanged="InputTextBox_TextChanged" />
+            </StackPanel>
+
+            <Grid ColumnDefinitions="*,*,*" ColumnSpacing="8">
+              <Button x:Name="ClearButton"
+                      Grid.Column="0"
+                      Content="Clear"
+                      Classes="clearKey"
+                      Click="ClearButton_Click" />
+              <Button x:Name="BackspaceButton"
+                      Grid.Column="1"
+                      Content="⌫  Delete"
+                      Classes="actionKey"
+                      Click="BackspaceButton_Click" />
+              <Button x:Name="SpaceButton"
+                      Grid.Column="2"
+                      Content="Space"
+                      Classes="actionKey"
+                      Click="SpaceButton_Click" />
+            </Grid>
+
+            <Grid x:Name="LetterKeypadGrid"
+                  ColumnDefinitions="*,*,*,*,*,*,*"
+                  RowDefinitions="Auto,Auto,Auto,Auto"
+                  FlowDirection="LeftToRight" />
+
+            <Border Background="#EDE0C6" CornerRadius="12" Padding="14,12">
+              <TextBlock Text="Only Hebrew letters are scored. Spaces, punctuation, and other characters count as zero."
+                         TextWrapping="Wrap"
+                         FontSize="14"
+                         Foreground="#59432C"
+                         HorizontalAlignment="Center"
+                         TextAlignment="Center" />
+            </Border>
+          </StackPanel>
+        </Border>
+      </Border>
+    </Grid>
+  </ScrollViewer>
+</Window>
